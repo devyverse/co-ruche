@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ruche Connectée</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Ruche Connectée</h1>
+    </header>
+    <main>
+        <section id="dashboard">
+            <h2>Tableau de bord</h2>
+            <div class="sensor">
+                <span>Température :</span> <span id="temp">-- °C</span>
+            </div>
+            <div class="sensor">
+                <span>Humidité :</span> <span id="hum">-- %</span>
+            </div>
+            <div class="sensor">
+                <span>Poids :</span> <span id="weight">-- kg</span>
+            </div>
+        </section>
+        <section id="alerts">
+            <h2>Alertes</h2>
+            <ul id="alert-list">
+                <li>Aucune alerte pour le moment</li>
+            </ul>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
