@@ -7,7 +7,7 @@ body {
 }
 
 header {
-    background: #000000;  /*#008CBA; bleu*/
+    background-color: #000000;  /*#008CBA; bleu*/
     color: white;
     padding: 15px;
     font-size: 24px;
